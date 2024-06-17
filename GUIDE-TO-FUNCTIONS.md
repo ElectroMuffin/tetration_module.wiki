@@ -6,9 +6,9 @@ This function is used to tetrate numbers recursively.
 
 Recursive tetration is more useful to tetrate larger numbers
 
-let's say you want to tetrate ³3 (3 tetrated by 3 (3^^3))
+Let's say you want to tetrate ³3 (3 tetrated by 3 (3^^3))
 
-if you want to do this you are gonna need to type in:
+If you want to do this you are gonna need to type in:
 
 `tetration.tetrate(3, 3)`
 
