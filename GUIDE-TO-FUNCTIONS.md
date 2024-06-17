@@ -12,7 +12,7 @@ If you want to do this you are gonna need to type in:
 
 `tetration.tetrate(3, 3)`
 
-this runs the function, which works like this:
+This runs the function, which works like this:
 
 `def tetrate(num, tet_by):
 
